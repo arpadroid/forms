@@ -108,9 +108,9 @@ class FieldOption extends ListItem {
         return true;
     }
 
-    /** @param {Event} _event */
-    onChange(_event) {
-        this.field?._callOnChange(_event);
+    /** @param {Event} event */
+    onChange(event) {
+        this.field?._callOnChange(event);
         this.setIsSelected();
     }
 }

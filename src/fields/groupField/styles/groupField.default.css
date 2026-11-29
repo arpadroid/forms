@@ -7,6 +7,11 @@
     container-type: inline-size;
 }
 
+.groupField__fields {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
 .groupField__summary__label {
     font-size: 1.05rem;
     font-weight: 800;

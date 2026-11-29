@@ -255,6 +255,7 @@ class TagField extends SelectCombo {
      */
     _onDeleteTag(tag) {
         this.removeValue(tag.getValue());
+        this._callOnChange();
         this.signal('deleteTag', tag);
         return false;
     }
