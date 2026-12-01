@@ -183,7 +183,9 @@ class OptionsField extends Field {
      * @param {FieldOptionConfigType[]} opt
      */
     onOptionsFetched(opt) {
-        this.setOptions(opt);
+        if (opt.length) {
+            this.setOptions(opt);
+        }
     }
 
     // #endregion Options
@@ -210,7 +212,7 @@ class OptionsField extends Field {
 
     async $initializeNodes() {
         await super.$initializeNodes();
-        this.optionsNode = /** @type {OptionsNodeType | null} */ (this.querySelector(`.${this.getProp('optionsClass')}`));
+        this.optionsNode = /** @type {FieldOptions} */ (this.querySelector(`.${this.getProp('optionsClass')}`));
         return true;
     }
 

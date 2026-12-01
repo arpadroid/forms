@@ -176,7 +176,7 @@
 
         &[open] {
             .groupField__details {
-                gap: 1rem;
+                gap: 0.25rem;
             }
         }
     }

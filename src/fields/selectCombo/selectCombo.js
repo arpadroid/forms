@@ -151,6 +151,20 @@ class SelectCombo extends SelectField {
             onSearch: this.onSearch,
             debounceDelay: this.getProp('debounce-search')
         });
+
+        this.search.on('search', ({ matches }) => {
+            this.emptyOption =
+                this.emptyOption ||
+                this.optionsNode?.addItem({
+                    label: 'No results',
+                    value: ''
+                });
+            if (matches.length === 0) {
+                this.emptyOption.style.display = '';
+            } else {
+                this.emptyOption.style.display = 'none';
+            }
+        });
     }
 
     // #endregion Render
