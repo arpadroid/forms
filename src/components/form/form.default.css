@@ -166,7 +166,7 @@
     }
 
     .arpaForm__fields {
-        gap: 0.25rem;
+        gap: 0.5rem;
         margin-top: 0;
 
         .groupField__fields.groupField__fields {
@@ -208,8 +208,8 @@
         display: none;
     }
 
-    .arpaField{
-        gap: .25rem;
+    .arpaField {
+        gap: 0.25rem;
 
         .arpaField__header .fieldLabel__text {
             padding-bottom: 0.5rem;
