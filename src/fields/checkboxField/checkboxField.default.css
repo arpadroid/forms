@@ -49,6 +49,10 @@
     }
 }
 
+.checkboxField__label {
+    gap: .75rem;
+}
+
 checkbox-field.arpaField:has(.arpaField__icon) .arpaField__input {
     padding-left: 0.75rem;
 }

@@ -100,7 +100,8 @@ class OptionsField extends Field {
      * @returns {FieldOption | undefined}
      */
     getSelectedOption(returnDefault = true) {
-        const option = this.getOption(this.getValue());
+        const val = this.getValue();
+        const option = this.getOption(val);
         return /** @type {FieldOption} */ (option || (returnDefault && this.getDefaultOption()) || undefined);
     }
 

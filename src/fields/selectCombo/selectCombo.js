@@ -204,7 +204,8 @@ class SelectCombo extends SelectField {
         await this.onRendered();
         /** @type {SelectOption} */
         this.selectedOption = this.getSelectedOption();
-        this.getOptions().forEach(option => option.removeAttribute('aria-selected'));
+        const options = this.getOptions();
+        options.forEach(option => option.removeAttribute('aria-selected'));
         this.selectedOption?.setAttribute('aria-selected', 'true');
         this.updateInputLabel();
         this.resetSearchState();
@@ -213,13 +214,14 @@ class SelectCombo extends SelectField {
     getValueLabel(option = this.getSelectedOption()) {
         const { renderValue } = this._config;
         const configValue = typeof renderValue === 'function' && renderValue(option);
-        return (
+        const rv =
             configValue ||
             option?.getProp('label') ||
-            option?.nodes.main.innerHTML?.trim() ||
+            option?.nodes?.main?.innerHTML?.trim() ||
+            option?.textContent?.trim() ||
             option?.getAttribute('value') ||
-            this.getProp('placeholder')
-        );
+            this.getProp('placeholder');
+        return rv;
     }
 
     /**

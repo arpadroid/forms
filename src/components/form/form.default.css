@@ -151,7 +151,18 @@
     padding: 0.4rem 0.7rem 0.7rem;
 
     .message.message {
+        min-height: 3rem;
+        padding: 0.5rem 0.5rem 0.5rem 1rem;
         border-radius: 0.5rem;
+
+        .listItem__icon {
+            margin-top: 0;
+            margin-right: 0.75rem;
+        }
+
+        .listItem__main {
+            min-height: 100%;
+        }
     }
 
     .arpaForm__fields {
@@ -197,8 +208,8 @@
         display: none;
     }
 
-    .arpaField.arpaField {
-        /* gap: 0; */
+    .arpaField{
+        gap: .25rem;
 
         .arpaField__header .fieldLabel__text {
             padding-bottom: 0.5rem;

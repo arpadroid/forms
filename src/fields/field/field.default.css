@@ -109,7 +109,8 @@
     padding-left: var(--input-padding);
     font-family: var(--primary-font);
     font-size: 1rem;
-    color: var(--text-color);
+    font-weight: 600;
+    color: var(--grey-600);
     background-color: var(--input-bg-color);
     border: 0.125rem solid var(--border-color);
     border: none;
