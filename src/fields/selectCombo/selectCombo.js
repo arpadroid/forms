@@ -201,7 +201,7 @@ class SelectCombo extends SelectField {
      */
     async updateValue() {
         await this.promise;
-        await this.onRendered();
+        await this.onRendered({ patient: true });
         /** @type {SelectOption} */
         this.selectedOption = this.getSelectedOption();
         const options = this.getOptions();
@@ -217,8 +217,9 @@ class SelectCombo extends SelectField {
         const rv =
             configValue ||
             option?.getProp('label') ||
-            option?.nodes?.main?.innerHTML?.trim() ||
+            option?._textContent?.trim() ||
             option?.textContent?.trim() ||
+            option?.nodes?.main?.textContent?.trim() ||
             option?.getAttribute('value') ||
             this.getProp('placeholder');
         return rv;
