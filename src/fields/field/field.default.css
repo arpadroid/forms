@@ -248,6 +248,12 @@ button.arpaField__input {
     }
 }
 
+.arpaField__header:has(.arpaField__errors:only-child) {
+    &:not(:has(li)) {
+        display: none;
+    }
+}
+
 .arpaField.arpaField--hasError {
     .arpaField__input {
         background-color: var(--red-lightest);
