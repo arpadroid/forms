@@ -148,7 +148,7 @@
 /* Compact */
 .arpaForm[variant='compact'] {
     gap: 0.6rem;
-    padding: 0 0.5rem 0.375rem;
+    padding: 0 0.25rem 0.5rem;
 
     .message.message {
         min-height: 3rem;
@@ -176,6 +176,8 @@
         margin-top: 0;
 
         .groupField__fields.groupField__fields {
+            gap: 0.5rem;
+            padding: 0;
             margin-bottom: 0;
         }
     }
