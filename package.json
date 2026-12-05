@@ -39,7 +39,7 @@
     },
     "homepage": "https://github.com/arpadroid/forms#readme",
     "devDependencies": {
-        "@babel/preset-env": "^8.0.7"
+        "@babel/preset-env": "^8.1.5"
     },
     "peerDependencies": {
         "@arpadroid/context": "file:../context",
