@@ -42,7 +42,7 @@
     align-items: center;
     padding: 0.5rem 0;
     margin: 0;
-    font-size: 1.3rem;
+    font-size: 1.375rem;
     font-weight: 700;
     color: var(--grey-700);
 
@@ -202,6 +202,7 @@
 
     .arpaForm__title {
         padding-left: 0;
+        margin-bottom: 0.5rem;
     }
 
     submit-button {
