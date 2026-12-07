@@ -52,7 +52,7 @@ class ImageItem extends FileItem {
                     on-click="{$onPreviewClick}"
                     class="imageItem__previewButtonRhs"
                     icon="visibility"
-                    tooltip="{i18n:lblPreview}"
+                    tooltip="{lblPreview}"
                 ></icon-button>
             </arpa-zone>
         `;

@@ -27,7 +27,6 @@ class FileItem extends ListItem {
             hasIcon: true,
             classNames: ['fileItem', () => (this.fileType && `fileItem--type--${this.fileType}`) || ''],
             lblRemoveFile: this.i18nText('lblRemoveFile'),
-            lblEditFile: '{i18n:lblEditFile}',
             listSelector: 'file-list,upload-list',
             hasDelete: true,
             hasEdit: false,
@@ -108,7 +107,7 @@ class FileItem extends ListItem {
                     variant="delete"
                     class="iconButton--small"
                     on-click="{$onDelete}"
-                    tooltip="{i18n:lblRemoveFile}"
+                    tooltip="{lblRemoveFile}"
                 ></arpa-node>
                 <arpa-node
                     tag="icon-button"
@@ -116,7 +115,7 @@ class FileItem extends ListItem {
                     name="editButton"
                     can-render="hasEdit()"
                     on-click="{$onEdit}"
-                    tooltip="{i18n:lblEditFile}"
+                    tooltip="{lblEditFile}"
                 ></arpa-node>
             </arpa-zone>
         `;

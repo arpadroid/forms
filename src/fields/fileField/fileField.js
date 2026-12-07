@@ -33,14 +33,11 @@ class FileField extends Field {
             extensions: [],
             fileComponent: 'file-item',
             fileListIcon: 'gallery_thumbnail',
-            fileListLabel: this.i18nText('lblUploadedFiles'),
+            fileListLabel: '{lblUploadedFiles}',
             hasDropArea: false,
             hasInputMask: false,
             inputComponent: 'file-field-input',
             inputType: 'file',
-            lblAddFile: this.i18n('lblAddFile'),
-            lblRemoveFile: this.i18nText('lblRemoveFile'),
-            lblUploads: '{i18n:lblUploads}',
             listComponent: 'file-list',
             uploadListComponent: 'file-list',
             uploadListIcon: 'upload'
@@ -223,7 +220,7 @@ class FileField extends Field {
                         id="{id}-uploadList"
                         title-icon="{uploadListIcon}"
                         can-render="hasUploads()"
-                        title="{i18n:lblUploads}"
+                        title="{lblUploads}"
                     ></arpa-node>
                 </div>
                 <arpa-node
