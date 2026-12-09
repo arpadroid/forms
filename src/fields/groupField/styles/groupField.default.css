@@ -73,7 +73,7 @@
 
     .groupField__fields > .arpaField:not(.fileField, .imageField, .audioField, .videoField) {
         flex: 1 1 50%;
-        max-width: calc(50% - 4px);
+        max-width: calc(50% - 1rem);
     }
 }
 
