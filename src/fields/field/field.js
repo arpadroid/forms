@@ -13,6 +13,8 @@ class Field extends ArpaElement {
     _validations = ['required', 'minLength', 'maxLength', 'size'];
     /** @type {FieldConfigType} */
     _config = this._config;
+    /** @type {FieldValidator | undefined} */
+    validator;
     touched = false;
     /** @type {string[]} */
     errorMessages = [];

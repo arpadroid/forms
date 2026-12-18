@@ -124,7 +124,7 @@ class FileItem extends ListItem {
     async connectedCallback() {
         /** @type {FileField | null} */
         this.field = this.closest('.arpaField');
-        /** @type {FileFieldConfigType} */
+        /** @type {FileFieldConfigType | undefined} */
         this.fieldConfig = this.field?._config;
         await this._initializeFile();
         super.connectedCallback();

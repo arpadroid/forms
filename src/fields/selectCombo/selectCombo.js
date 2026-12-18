@@ -1,6 +1,7 @@
 /**
  * @typedef {import('./selectOption/selectOption.js').default} SelectOption
- * @typedef {import('../optionsField//fieldOption/fieldOption.types').FieldOptionConfigType} FieldOptionConfigType
+ * @typedef {import('../optionsField/fieldOption/fieldOption.types').FieldOptionConfigType} FieldOptionConfigType
+ * @typedef {import('../optionsField/fieldOption/fieldOption.js').default} FieldOption
  * @typedef {import('./selectCombo.types').SelectComboConfigType} SelectComboConfigType
  * @typedef {import('@arpadroid/tools').SearchToolCallbackType} SearchToolCallbackType
  */
@@ -174,6 +175,7 @@ class SelectCombo extends SelectField {
     /////////////////////////
 
     async _initializeValue() {
+        /** @type {FieldOption | undefined} */
         this.selectedOption = this.getSelectedOption();
         this.updateValue();
     }
@@ -202,7 +204,7 @@ class SelectCombo extends SelectField {
     async updateValue() {
         await this.promise;
         await this.onRendered({ patient: true });
-        /** @type {SelectOption} */
+        /** @type {FieldOption | undefined} */
         this.selectedOption = this.getSelectedOption();
         const options = this.getOptions();
         options.forEach(option => option.removeAttribute('aria-selected'));

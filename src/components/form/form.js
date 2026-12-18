@@ -291,7 +291,7 @@ class FormComponent extends ArpaElement {
     }
 
     /**
-     * @param {FormSubmitType} onSubmit
+     * @param {FormSubmitType} [onSubmit]
      * @returns {Promise<FormSubmitResponseType> | undefined | boolean}
      */
     _callOnSubmit(onSubmit = this._config?.onSubmit) {

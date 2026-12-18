@@ -29,7 +29,7 @@ class FieldValidator {
         /** @type {Field} */
         this.field = field;
         /** @type {FieldConfigType} */
-        this.config = this.field.getConfig();
+        this.config = /** @type {FieldConfigType} */ (this.field.getConfig());
     }
 
     /**
