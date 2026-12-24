@@ -1,15 +1,41 @@
 {
     "name": "@arpadroid/forms",
-    "version": "1.0.0",
+    "version": "0.0.1",
     "description": "A web components library for building forms",
     "exports": {
+        "./arpadroid.config": {
+            "types": "./dist/@types/arpadroid.config.d.ts",
+            "import": "./src/arpadroid.config.js"
+        },
+        "./themes/*": "./dist/themes/*",
+        "./dist/themes/*": "./dist/themes/*",
         ".": {
             "types": "./dist/@types/types.compiled.d.ts",
             "import": "./dist/arpadroid-forms.js"
         }
     },
+    "main": "./dist/arpadroid-forms.js",
     "types": "./dist/@types/types.compiled.d.ts",
+    "customElements": "./custom-elements.json",
     "type": "module",
+    "sideEffects": true,
+    "files": [
+        "dist/arpadroid-forms.js",
+        "dist/@types",
+        "!dist/@types/**/*.test.*",
+        "!dist/@types/**/*.stories.*",
+        "!dist/@types/**/stories/**",
+        "!dist/@types/**/test/**",
+        "!dist/@types/**/tests/**",
+        "!dist/@types/**/*.js",
+        "dist/i18n",
+        "dist/themes",
+        "src/arpadroid.config.js",
+        "custom-elements.json",
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+    ],
     "scripts": {
         "build:manifest": "arpadroid-manifest",
         "build": "arpadroid-build --minify",
@@ -17,8 +43,10 @@
         "clean": "arpadroid-clean",
         "dev": "arpadroid-build --watch --storybook",
         "initialize": "arpadroid-initialize",
+        "lint": "arpadroid-lint src",
         "t": "npm run test -- --slim",
-        "test": "arpadroid-test --storybook --jest"
+        "test": "arpadroid-test --storybook --jest",
+        "prepublishOnly": "npm run clean && npm install --dry-run=false && npm run build && npm run check:types && npm run lint && npm test"
     },
     "repository": {
         "type": "git",
@@ -38,19 +66,33 @@
         "url": "https://github.com/arpadroid/forms/issues"
     },
     "homepage": "https://github.com/arpadroid/forms#readme",
+    "engines": {
+        "node": ">=22.22.0",
+        "npm": ">=10.9.3"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
     "devDependencies": {
+        "@arpadroid/context": "^0.0.3",
+        "@arpadroid/i18n": "^1.0.8",
+        "@arpadroid/lists": "^0.0.1",
+        "@arpadroid/messages": "^1.0.0",
+        "@arpadroid/module": "file:../module",
+        "@arpadroid/navigation": "^0.0.1",
+        "@arpadroid/resources": "^0.0.2",
+        "@arpadroid/services": "^0.0.2",
+        "@arpadroid/signals": "^0.0.2",
+        "@arpadroid/tools": "^0.1.2",
+        "@arpadroid/tools-iso": "^0.0.4",
+        "@arpadroid/ui": "^0.0.2",
         "@babel/preset-env": "^8.1.5"
     },
     "peerDependencies": {
-        "@arpadroid/context": "file:../context",
-        "@arpadroid/i18n": "file:../i18n",
-        "@arpadroid/lists": "file:../lists",
-        "@arpadroid/messages": "file:../messages",
-        "@arpadroid/module": "file:../module",
-        "@arpadroid/navigation": "file:../navigation",
-        "@arpadroid/resources": "file:../resources",
-        "@arpadroid/services": "file:../services",
-        "@arpadroid/tools": "file:../tools",
-        "@arpadroid/ui": "file:../ui"
+        "@arpadroid/i18n": "^1.0.8",
+        "@arpadroid/lists": "^0.0.1",
+        "@arpadroid/messages": "^1.0.0",
+        "@arpadroid/tools": "^0.1.2",
+        "@arpadroid/ui": "^0.0.2"
     }
 }

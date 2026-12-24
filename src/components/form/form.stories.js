@@ -7,7 +7,6 @@
  * @typedef {import('../../fields/selectField/selectField.js').default} SelectField
  * @typedef {import('../../fields/selectCombo/selectCombo.js').default} SelectCombo
  * @typedef {import('../../fields/tagField/tagField.js').default} TagField
- *
  */
 
 import { expect, waitFor, userEvent, fn } from 'storybook/test';

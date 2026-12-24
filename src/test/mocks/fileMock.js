@@ -1,5 +1,4 @@
 /* eslint-disable quotes */
-/* eslint-disable sonarjs/no-duplicate-string */
 
 export const TextFileSmall = new File(['some text larger than 100 kilobytes'], 'small text file.txt', { type: 'text/plain' });
 

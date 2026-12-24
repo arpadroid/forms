@@ -7,6 +7,10 @@
  */
 const html = String.raw;
 
+/**
+ * Renders the reusable group field story content.
+ * @returns {string}
+ */
 export function renderFieldContent() {
     return html`
         <email-field id="email" label="Email" required value="some@email.com"></email-field>

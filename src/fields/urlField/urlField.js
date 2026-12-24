@@ -28,7 +28,7 @@ class UrlField extends TextField {
             try {
                 const url = new URL(value);
                 isValid = removeLastSlash(url.href) === removeLastSlash(value);
-            } catch (error) {
+            } catch (_error) {
                 isValid = false;
             }
         }
