@@ -1,6 +1,6 @@
 # README - **_`@arpadroid/forms`_**
 
-![version](https://img.shields.io/badge/version-0.0.1-lightblue)
+![version](https://img.shields.io/badge/version-1.1.0-lightblue)
 ![node version](https://img.shields.io/badge/node-%3E%3D22.22.0-lightyellow)
 ![npm version](https://img.shields.io/badge/npm-%3E%3D10.9.3-pink)
 
@@ -39,19 +39,19 @@ The supported package installation and development runtimes are Node.js 22.22 or
 
 Install the peer packages declared by this release:
 
-- `@arpadroid/i18n` `^1.0.8`
-- `@arpadroid/lists` `^0.0.1`
-- `@arpadroid/messages` `^1.0.0`
-- `@arpadroid/tools` `^0.1.2`
-- `@arpadroid/ui` `^0.0.2`
+- `@arpadroid/i18n` `^1.1.0`
+- `@arpadroid/lists` `^1.1.0`
+- `@arpadroid/messages` `^1.1.0`
+- `@arpadroid/tools` `^1.1.0`
+- `@arpadroid/ui` `^1.1.0`
 
 ## Installation
 
 ```bash
 npm install @arpadroid/forms \
-  @arpadroid/i18n@^1.0.8 @arpadroid/lists@^0.0.1 \
-  @arpadroid/messages@^1.0.0 @arpadroid/tools@^0.1.2 \
-  @arpadroid/ui@^0.0.2
+  @arpadroid/i18n@^1.1.0 @arpadroid/lists@^1.1.0 \
+  @arpadroid/messages@^1.1.0 @arpadroid/tools@^1.1.0 \
+  @arpadroid/ui@^1.1.0
 ```
 
 ## Quick Start

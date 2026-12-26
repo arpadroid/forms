@@ -1,6 +1,6 @@
 {
     "name": "@arpadroid/forms",
-    "version": "0.0.1",
+    "version": "1.1.0",
     "description": "A web components library for building forms",
     "exports": {
         "./arpadroid.config": {
@@ -74,25 +74,30 @@
         "access": "public"
     },
     "devDependencies": {
-        "@arpadroid/context": "^0.0.3",
-        "@arpadroid/i18n": "^1.0.8",
-        "@arpadroid/lists": "^0.0.1",
-        "@arpadroid/messages": "^1.0.0",
+        "@arpadroid/context": "^1.1.0",
+        "@arpadroid/i18n": "^1.1.0",
+        "@arpadroid/lists": "^1.1.0",
+        "@arpadroid/messages": "^1.1.0",
         "@arpadroid/module": "file:../module",
-        "@arpadroid/navigation": "^0.0.1",
-        "@arpadroid/resources": "^0.0.2",
-        "@arpadroid/services": "^0.0.2",
-        "@arpadroid/signals": "^0.0.2",
-        "@arpadroid/tools": "^0.1.2",
-        "@arpadroid/tools-iso": "^0.0.4",
-        "@arpadroid/ui": "^0.0.2",
+        "@arpadroid/resources": "^1.1.0",
+        "@arpadroid/services": "^1.1.0",
+        "@arpadroid/signals": "^1.1.0",
+        "@arpadroid/tools": "^1.1.0",
+        "@arpadroid/tools-iso": "^1.1.0",
+        "@arpadroid/ui": "^1.1.0",
         "@babel/preset-env": "^8.1.5"
     },
     "peerDependencies": {
-        "@arpadroid/i18n": "^1.0.8",
-        "@arpadroid/lists": "^0.0.1",
-        "@arpadroid/messages": "^1.0.0",
-        "@arpadroid/tools": "^0.1.2",
-        "@arpadroid/ui": "^0.0.2"
+        "@arpadroid/context": "^1.1.0",
+        "@arpadroid/i18n": "^1.1.0",
+        "@arpadroid/lists": "^1.1.0",
+        "@arpadroid/messages": "^1.1.0",
+        "@arpadroid/resources": "^1.1.0",
+        "@arpadroid/services": "^1.1.0",
+        "@arpadroid/tools": "^1.1.0",
+        "@arpadroid/ui": "^1.1.0"
+    },
+    "allowScripts": {
+        "file:../../../module": true
     }
 }
