@@ -214,14 +214,12 @@ class TagField extends SelectCombo {
 
     getValue() {
         /** @type {TagItem[]} */
-        const items = /** @type {TagItem[]} */ (Array.from(this.tagList?.childNodes || []));
-        return (
-            items
-                ?.filter(item => item instanceof HTMLElement)
-                .map(item => {
-                    return item.getValue();
-                }) ?? this.value
+        const items = /** @type {TagItem[]} */ (
+            Array.from(this.tagList?.children || []).filter(
+                item => item instanceof HTMLElement && 'getValue' in item && typeof item.getValue === 'function'
+            )
         );
+        return items.length ? items.map(item => item.getValue()) : this.value;
     }
 
     allowTextInput() {
