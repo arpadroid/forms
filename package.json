@@ -88,6 +88,7 @@
         "@arpadroid/tools": "^1.1.0",
         "@arpadroid/tools-iso": "^1.1.0",
         "@arpadroid/ui": "^1.1.0",
+        "@babel/core": "^8.1.9",
         "@babel/preset-env": "^8.1.5"
     },
     "peerDependencies": {
