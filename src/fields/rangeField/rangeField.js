@@ -1,4 +1,4 @@
-/** @typedef {import('./rangeField.types').RangeFieldConfigType} RangeFieldConfigType */
+/** @typedef {import('./rangeField.types.js').RangeFieldConfigType} RangeFieldConfigType */
 import { defineCustomElement, mergeObjects } from '@arpadroid/tools';
 import Field from '../field/field.js';
 const html = String.raw;

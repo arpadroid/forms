@@ -1,5 +1,5 @@
-import SelectOption from '../selectOption/selectOption';
-import { FieldOptionsConfigType } from '../../optionsField/fieldOptions/fieldOptions.types';
+import SelectOption from '../selectOption/selectOption.js';
+import { FieldOptionsConfigType } from '../../optionsField/fieldOptions/fieldOptions.types.js';
 
 export type SelectOptionsConfigType = FieldOptionsConfigType & {
     itemComponent: typeof SelectOption;

@@ -1,5 +1,5 @@
 /**
- * @typedef {import('./timeField.types').TimeFieldConfigType} TimeFieldConfigType
+ * @typedef {import('./timeField.types.js').TimeFieldConfigType} TimeFieldConfigType
  * @typedef {import('@arpadroid/ui').IconButton} IconButton
  */
 import { mergeObjects, attr, timeStringToSeconds, defineCustomElement } from '@arpadroid/tools';

@@ -1,4 +1,4 @@
-/** @typedef {import('../optionsField/optionsField.types').OptionsFieldConfigType} OptionsFieldConfigType */
+/** @typedef {import('../optionsField/optionsField.types.js').OptionsFieldConfigType} OptionsFieldConfigType */
 import { defineCustomElement, mergeObjects } from '@arpadroid/tools';
 import OptionsField from '../optionsField/optionsField.js';
 

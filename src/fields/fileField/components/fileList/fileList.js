@@ -1,7 +1,7 @@
 /**
- * @typedef {import('./fileList.types').FileListConfigType} FileListConfigType
+ * @typedef {import('./fileList.types.js').FileListConfigType} FileListConfigType
  * @typedef {import('@arpadroid/tools').FilePayloadType} FilePayloadType
- * @typedef {import('../fileItem/fileItem.types').FileItemConfigType} FileItemConfigType
+ * @typedef {import('../fileItem/fileItem.types.js').FileItemConfigType} FileItemConfigType
  */
 import { mergeObjects, mechanize, defineCustomElement } from '@arpadroid/tools';
 import FileItem from '../fileItem/fileItem.js';

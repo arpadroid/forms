@@ -1,4 +1,4 @@
-/** @typedef {import('./imageField.types').ImageFieldConfigType} ImageFieldConfigType */
+/** @typedef {import('./imageField.types.js').ImageFieldConfigType} ImageFieldConfigType */
 import { I18n } from '@arpadroid/i18n';
 import { defineCustomElement, mergeObjects } from '@arpadroid/tools';
 import FileField from '../fileField/fileField.js';

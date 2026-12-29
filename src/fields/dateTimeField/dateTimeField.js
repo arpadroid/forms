@@ -1,4 +1,4 @@
-/** @typedef {import('./dateTimeField.types').DateTimeFieldConfigType} DateTimeFieldConfigType */
+/** @typedef {import('./dateTimeField.types.js').DateTimeFieldConfigType} DateTimeFieldConfigType */
 import DateField from '../dateField/dateField.js';
 import { defineCustomElement, mergeObjects } from '@arpadroid/tools';
 const html = String.raw;

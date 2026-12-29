@@ -1,5 +1,5 @@
-import { FieldConfigType } from '../field/field.types';
-import { TagOptionConfigType } from './components/tagOption/tagOption.types';
+import { FieldConfigType } from '../field/field.types.js';
+import { TagOptionConfigType } from './components/tagOption/tagOption.types.js';
 
 export type TagFieldConfigType = FieldConfigType & {
     tags?: TagOptionConfigType[];

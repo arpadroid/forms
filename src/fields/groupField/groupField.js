@@ -2,7 +2,7 @@ import { mergeObjects, defineCustomElement } from '@arpadroid/tools';
 import Field from '../field/field.js';
 
 /**
- * @typedef {import('./groupField.types').GroupFieldConfigType} GroupFieldConfigType
+ * @typedef {import('./groupField.types.js').GroupFieldConfigType} GroupFieldConfigType
  */
 
 const html = String.raw;

@@ -1,4 +1,4 @@
-import { FieldConfigType } from '../field/field.types';
+import { FieldConfigType } from '../field/field.types.js';
 
 export type GroupFieldConfigType = FieldConfigType & {
     open?: boolean | 'false';

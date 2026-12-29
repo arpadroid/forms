@@ -1,4 +1,4 @@
-/** @typedef {import('./imageItem.types').ImageItemConfigType} ImageItemConfigType */
+/** @typedef {import('./imageItem.types.js').ImageItemConfigType} ImageItemConfigType */
 
 import FileItem from '../../../fileField/components/fileItem/fileItem.js';
 import { defineCustomElement, mergeObjects } from '@arpadroid/tools';

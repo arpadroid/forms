@@ -1,9 +1,9 @@
 /**
- * @typedef {import('./fieldOption/fieldOption.types').FieldOptionConfigType} FieldOptionConfigType
- * @typedef {import('./optionsField.types').OptionsFieldConfigType} OptionsFieldConfigType
+ * @typedef {import('./fieldOption/fieldOption.types.js').FieldOptionConfigType} FieldOptionConfigType
+ * @typedef {import('./optionsField.types.js').OptionsFieldConfigType} OptionsFieldConfigType
  * @typedef {import('./fieldOption/fieldOption.js').default} FieldOption
  * @typedef {import('./fieldOptions/fieldOptions.js').default} FieldOptions
- * @typedef {import('./optionsField.types').OptionsNodeType} OptionsNodeType
+ * @typedef {import('./optionsField.types.js').OptionsNodeType} OptionsNodeType
  * @typedef {import('@arpadroid/ui').CircularSpinner} CircularSpinner
  */
 import { $attr, defineCustomElement, mergeObjects, renderNode } from '@arpadroid/tools';

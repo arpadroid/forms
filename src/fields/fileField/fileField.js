@@ -1,6 +1,6 @@
 /**
- * @typedef {import('./fileField.types').FileFieldConfigType} FileFieldConfigType
- * @typedef {import('./components/fileItem/fileItem.types').FileItemConfigType} FileItemConfigType
+ * @typedef {import('./fileField.types.js').FileFieldConfigType} FileFieldConfigType
+ * @typedef {import('./components/fileItem/fileItem.types.js').FileItemConfigType} FileItemConfigType
  * @typedef {import('./components/fileItem/fileItem.js').default} FileItem
  * @typedef {import('./components/fileList/fileList.js').default} FileList
  * @typedef {import("@arpadroid/ui").DropArea} DropArea

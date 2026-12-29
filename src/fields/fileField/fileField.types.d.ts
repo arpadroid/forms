@@ -1,5 +1,5 @@
-import { FieldConfigType } from '../field/field.types';
-import FileItem from './components/fileItem/fileItem';
+import { FieldConfigType } from '../field/field.types.js';
+import FileItem from './components/fileItem/fileItem.js';
 
 export type FileFieldConfigType = FieldConfigType & {
     allowMultiple?: boolean;

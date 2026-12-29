@@ -1,7 +1,7 @@
 import { I18n } from '@arpadroid/i18n';
 import TextField from '../textField/textField.js';
 import { defineCustomElement } from '@arpadroid/tools';
-/** @typedef {import('../field/field.types').FieldConfigType} FieldConfigType */
+/** @typedef {import('../field/field.types.js').FieldConfigType} FieldConfigType */
 
 class EmailField extends TextField {
     /**

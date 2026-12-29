@@ -1,5 +1,5 @@
 /**
- * @typedef {import('./numberField.types').NumberFieldConfigType} NumberFieldConfigType
+ * @typedef {import('./numberField.types.js').NumberFieldConfigType} NumberFieldConfigType
  * @typedef {import('../field/field.types.js').FieldConfigType} FieldConfigType
  * @typedef {import('../field/field.types.js').PreProcessValueType<number | string>} PreProcessValueType
  */

@@ -1,9 +1,9 @@
 /**
- * @typedef {import('./fileItem.types').FileItemConfigType} FileItemConfigType
+ * @typedef {import('./fileItem.types.js').FileItemConfigType} FileItemConfigType
  * @typedef {import('../../fileField.js').default} FileField
  * @typedef {import('@arpadroid/ui').IconButton} IconButton
- * @typedef {import('../../fileField.types').FileFieldConfigType} FileFieldConfigType
- * @typedef {import('./fileItem.types').FileItemPayloadType} FileItemPayloadType
+ * @typedef {import('../../fileField.types.js').FileFieldConfigType} FileFieldConfigType
+ * @typedef {import('./fileItem.types.js').FileItemPayloadType} FileItemPayloadType
  */
 
 import { mergeObjects, processFile, formatBytes, getFileType, getFileIcon, defineCustomElement } from '@arpadroid/tools';

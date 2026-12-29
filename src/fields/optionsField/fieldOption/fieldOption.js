@@ -1,6 +1,6 @@
 /**
  * @typedef {import('../../field/field.js').default} Field
- * @typedef {import('./fieldOption.types').FieldOptionConfigType} FieldOptionConfigType
+ * @typedef {import('./fieldOption.types.js').FieldOptionConfigType} FieldOptionConfigType
  */
 import { mechanize, defineCustomElement, mergeObjects } from '@arpadroid/tools';
 import { ListItem } from '@arpadroid/lists';

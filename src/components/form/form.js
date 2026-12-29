@@ -1,10 +1,10 @@
 /**
- * @typedef {import('./form.types').FormConfigType} FormConfigType
- * @typedef {import('./form.types').FormSubmitType} FormSubmitType
- * @typedef {import('./form.types').FormSubmitResponseType} FormSubmitResponseType
- * @typedef {import('../../fields/field/field').default} FieldComponent
+ * @typedef {import('./form.types.js').FormConfigType} FormConfigType
+ * @typedef {import('./form.types.js').FormSubmitType} FormSubmitType
+ * @typedef {import('./form.types.js').FormSubmitResponseType} FormSubmitResponseType
+ * @typedef {import('../../fields/field/field.js').default} FieldComponent
  * @typedef {import('@arpadroid/messages').Messages} Messages
- * @typedef {import('../../fields/submitButton/submitButton').default} SubmitButton
+ * @typedef {import('../../fields/submitButton/submitButton.js').default} SubmitButton
  */
 import { mergeObjects, copyObjectProps, defineCustomElement } from '@arpadroid/tools';
 import { observerMixin, renderNode, dummySignal, dummyListener, dummyOff } from '@arpadroid/tools';

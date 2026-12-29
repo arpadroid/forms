@@ -1,4 +1,4 @@
-/** @typedef {import('./textArea.types').TextAreaConfigType} TextAreaConfigType */
+/** @typedef {import('./textArea.types.js').TextAreaConfigType} TextAreaConfigType */
 import { defineCustomElement, mergeObjects } from '@arpadroid/tools';
 import TextField from '../textField/textField.js';
 class TextAreaField extends TextField {

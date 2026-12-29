@@ -1,6 +1,6 @@
-import { FieldOptionConfigType } from '../optionsField/fieldOption/fieldOption.types';
-import { FieldOption } from '../optionsField/optionsField';
-import { SelectFieldConfigType } from '../selectField/selectField.types';
+import { FieldOptionConfigType } from '../optionsField/fieldOption/fieldOption.types.js';
+import { FieldOption } from '../optionsField/optionsField.js';
+import { SelectFieldConfigType } from '../selectField/selectField.types.js';
 
 export type SelectComboConfigType = SelectFieldConfigType & {
     // preprocessInput?: (config: ButtonInterface, selectedOption: FieldOptionInterface) => void;

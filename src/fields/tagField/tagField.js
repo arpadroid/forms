@@ -1,5 +1,5 @@
 /**
- * @typedef {import('./tagField.types').TagFieldConfigType} TagFieldConfigType
+ * @typedef {import('./tagField.types.js').TagFieldConfigType} TagFieldConfigType
  * @typedef {import('@arpadroid/lists').TagList} TagList
  * @typedef {import('./components/tagOption/tagOption.js').TagOptionConfigType} TagOptionConfigType
  * @typedef {import('@arpadroid/lists').TagItem} TagItem

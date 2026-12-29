@@ -1,6 +1,6 @@
-import { FieldConfigType } from '../field/field.types';
-import { FieldOptionConfigType } from './fieldOption/fieldOption.types';
-import OptionsField from './optionsField';
+import { FieldConfigType } from '../field/field.types.js';
+import { FieldOptionConfigType } from './fieldOption/fieldOption.types.js';
+import OptionsField from './optionsField.js';
 
 export type OptionsFieldConfigType = FieldConfigType & {
     autoFetchOptions?: boolean;

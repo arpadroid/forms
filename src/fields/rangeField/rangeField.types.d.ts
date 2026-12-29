@@ -1,4 +1,4 @@
-import { FieldConfigType } from '../field/field.types';
+import { FieldConfigType } from '../field/field.types.js';
 
 export type RangeFieldConfigType = FieldConfigType & {
     min?: number;

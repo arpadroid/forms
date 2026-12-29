@@ -1,5 +1,5 @@
 /**
- * @typedef {import('./checkboxesField.types').CheckboxesFieldConfigType} CheckboxesFieldConfigType
+ * @typedef {import('./checkboxesField.types.js').CheckboxesFieldConfigType} CheckboxesFieldConfigType
  */
 import { defineCustomElement, mergeObjects } from '@arpadroid/tools';
 import ArrayField from '../arrayField/arrayField.js';

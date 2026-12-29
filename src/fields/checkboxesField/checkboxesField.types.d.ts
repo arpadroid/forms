@@ -1,4 +1,4 @@
-import { OptionsFieldConfigType } from '../optionsField/optionsField.types';
+import { OptionsFieldConfigType } from '../optionsField/optionsField.types.js';
 
 export type CheckboxesFieldConfigType = OptionsFieldConfigType & {
     hasLabelToggle?: boolean;

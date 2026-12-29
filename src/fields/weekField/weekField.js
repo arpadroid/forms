@@ -1,5 +1,5 @@
 /**
- * @typedef {import('./weekField.types').WeekFieldConfigType} WeekFieldConfigType
+ * @typedef {import('./weekField.types.js').WeekFieldConfigType} WeekFieldConfigType
  * @typedef {import('@arpadroid/ui').IconButton} IconButton
  */
 import { defineCustomElement, mergeObjects } from '@arpadroid/tools';

@@ -1,5 +1,5 @@
 /**
- * @typedef {import('./passwordField.types').PasswordFieldConfigType} PasswordFieldConfigType
+ * @typedef {import('./passwordField.types.js').PasswordFieldConfigType} PasswordFieldConfigType
  * @typedef {import('@arpadroid/ui').IconButton} IconButton
  */
 import { $attr, defineCustomElement, mergeObjects, RegexTool } from '@arpadroid/tools';

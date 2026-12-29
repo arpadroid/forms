@@ -1,5 +1,5 @@
 /**
- * @typedef {import('./searchField.types').SearchFieldConfigType} SearchFieldConfigType
+ * @typedef {import('./searchField.types.js').SearchFieldConfigType} SearchFieldConfigType
  * @typedef {import('@arpadroid/ui').IconButton} IconButton
  */
 import { I18n } from '@arpadroid/i18n';

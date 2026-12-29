@@ -1,5 +1,5 @@
 /**
- * @typedef {import('./submitButton.types').SubmitButtonConfigType} SubmitButtonConfigType
+ * @typedef {import('./submitButton.types.js').SubmitButtonConfigType} SubmitButtonConfigType
  */
 import { Button } from '@arpadroid/ui';
 import { defineCustomElement, mergeObjects } from '@arpadroid/tools';
@@ -24,7 +24,7 @@ class SubmitButton extends Button {
     async $initializeNodes() {
         await super.$initializeNodes();
         await this.waitForNodes();
-        /** @type {import('../field/field').FormComponent | null} */
+        /** @type {import('../field/field.js').FormComponent | null} */
         this.form = this.closest('arpa-form');
         this.form?.on('change', this._handleButtonState);
         this._handleButtonState();

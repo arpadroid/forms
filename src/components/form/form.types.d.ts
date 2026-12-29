@@ -1,5 +1,5 @@
 import { ArpaElementConfigType } from '@arpadroid/ui';
-import type FormComponent from './form';
+import type FormComponent from './form.js';
 
 export type FormSubmitResponseType = {
     formValues?: Record<string, unknown>;

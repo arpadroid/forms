@@ -1,4 +1,4 @@
-/** @typedef {import('./dateField.types').DateFieldConfigType} DateFieldConfigType */
+/** @typedef {import('./dateField.types.js').DateFieldConfigType} DateFieldConfigType */
 import { attr, formatDate, isAfter, isBefore, mergeObjects, defineCustomElement } from '@arpadroid/tools';
 import Field from '../field/field.js';
 import { I18n } from '@arpadroid/i18n';

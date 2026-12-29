@@ -1,9 +1,9 @@
 /**
- * @typedef {import('./fieldOptions.types').FieldOptionsConfigType} FieldOptionsConfigType
+ * @typedef {import('./fieldOptions.types.js').FieldOptionsConfigType} FieldOptionsConfigType
  */
 import { defineCustomElement, mergeObjects } from '@arpadroid/tools';
 import { List } from '@arpadroid/lists';
-import FieldOption from '../fieldOption/fieldOption';
+import FieldOption from '../fieldOption/fieldOption.js';
 
 class FieldOptions extends List {
     /** @type {FieldOptionsConfigType} */

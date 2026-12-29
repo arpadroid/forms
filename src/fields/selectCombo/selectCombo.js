@@ -1,8 +1,8 @@
 /**
  * @typedef {import('./selectOption/selectOption.js').default} SelectOption
- * @typedef {import('../optionsField/fieldOption/fieldOption.types').FieldOptionConfigType} FieldOptionConfigType
+ * @typedef {import('../optionsField/fieldOption/fieldOption.types.js').FieldOptionConfigType} FieldOptionConfigType
  * @typedef {import('../optionsField/fieldOption/fieldOption.js').default} FieldOption
- * @typedef {import('./selectCombo.types').SelectComboConfigType} SelectComboConfigType
+ * @typedef {import('./selectCombo.types.js').SelectComboConfigType} SelectComboConfigType
  * @typedef {import('@arpadroid/tools').SearchToolCallbackType} SearchToolCallbackType
  */
 import { mergeObjects, addSearchMatchMarkers, SearchTool, defineCustomElement } from '@arpadroid/tools';

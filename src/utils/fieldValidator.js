@@ -1,5 +1,5 @@
 /**
- * @typedef {import("../fields/field/field.types").FieldConfigType} FieldConfigType
+ * @typedef {import("../fields/field/field.types.js").FieldConfigType} FieldConfigType
  * @typedef {import('../fields/field/field.js').default} Field
  * @typedef {import('../fields/fileField/fileField.js').default} FileField
  * @typedef {import('../fields/colorField/colorField.js').default} ColorField

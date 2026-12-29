@@ -1,4 +1,4 @@
-import { FileItemConfigType } from '../../../fileField/components/fileItem/fileItem.types';
+import { FileItemConfigType } from '../../../fileField/components/fileItem/fileItem.types.js';
 
 export type ImageItemConfigType = FileItemConfigType & {
     fileSize?: number;

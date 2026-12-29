@@ -1,5 +1,5 @@
 /**
- * @typedef {import('../../optionsField/fieldOption/fieldOption.types').FieldOptionConfigType} FieldOptionConfigType
+ * @typedef {import('../../optionsField/fieldOption/fieldOption.types.js').FieldOptionConfigType} FieldOptionConfigType
  * @typedef {import('../../checkboxesField/checkboxesField.js').default} RadioField
  */
 

@@ -1,6 +1,6 @@
 /**
- * @typedef {import('../../components/form/form').default} FormComponent
- * @typedef {import('./field.types').FieldConfigType} FieldConfigType
+ * @typedef {import('../../components/form/form.js').default} FormComponent
+ * @typedef {import('./field.types.js').FieldConfigType} FieldConfigType
  * @typedef {import('@arpadroid/ui').Tooltip} Tooltip
  */
 import { $attr, defineCustomElement, dummyListener, dummySignal, mergeObjects } from '@arpadroid/tools';
