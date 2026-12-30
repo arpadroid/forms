@@ -20,6 +20,7 @@ class TextField extends Field {
      */
     setRegexValidation(regex = this.getProp('regex'), message = this.getProp('regex-message')) {
         if (typeof regex === 'string') {
+            // eslint-disable-next-line security/detect-non-literal-regexp
             regex = RegexTool[regex] || new RegExp(regex);
         }
 
