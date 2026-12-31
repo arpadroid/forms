@@ -266,7 +266,7 @@ class FormComponent extends ArpaElement {
 
     /**
      * Debounces submit, validates form and if valid calls the onSubmit callback.
-     * @param {Event} event
+     * @param {Event} [event]
      * @returns {Promise<FormSubmitResponseType> | undefined | boolean}
      */
     submitForm(event) {

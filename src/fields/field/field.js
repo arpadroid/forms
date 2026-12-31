@@ -120,7 +120,7 @@ class Field extends ArpaElement {
      * @returns {string} The i18n component.
      */
     i18n(key, replacements, attributes, base = this.i18nFieldKey) {
-        return super.i18n(key, replacements) || super.i18n(key, replacements, attributes, base);
+        return (super.i18nText(key) && super.i18n(key, replacements)) || super.i18n(key, replacements, attributes, base);
     }
 
     // #endregion
@@ -163,7 +163,7 @@ class Field extends ArpaElement {
                 <arpa-node name="labelWrapper" tag="label" for="{id}" can-render="label">
                     <arpa-node name="labelIcon" tag="arpa-icon"></arpa-node>
                     <arpa-node tag="span" name="label" id="{labelId}"></arpa-node>
-                    <arpa-node tag="span" name="requiredSign" can-render="{required}">*</arpa-node>
+                    <arpa-node tag="span" name="requiredSign" can-render="required">*</arpa-node>
                 </arpa-node>
 
                 <arpa-node

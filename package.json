@@ -44,7 +44,7 @@
         "clean:projects": "arpadroid-clean-projects",
         "install:projects": "arpadroid-install-projects",
         "update:projects": "arpadroid-update-projects",
-        "dev": "arpadroid-build --watch --storybook",
+        "dev": "arpadroid-build --watch --storybook --dev",
         "initialize": "arpadroid-initialize",
         "lint": "arpadroid-lint src",
         "t": "npm run test -- --slim",

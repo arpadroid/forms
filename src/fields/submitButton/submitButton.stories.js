@@ -11,7 +11,8 @@ const html = String.raw;
 
 /** @type {Meta} */
 const SubmitButtonStory = {
-    title: 'Forms/Components/Submit Button',
+    id: 'forms-components-submit-button',
+    title: 'Forms/Fields/Submit Button',
     tags: [],
     component: 'submit-button',
     args: {
