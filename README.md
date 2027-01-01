@@ -8,7 +8,8 @@
 
 > Browser-first form components for the Arpadroid ecosystem. The package ships an ESM bundle, TypeScript declarations, field components, themes, locale assets, and a custom-elements manifest.
 
-## Table of Contents
+<details class="toc">
+<summary><strong>📑 Table Of Contents</strong></summary>
 
 - [Scope](#scope)
 - [Requirements](#requirements)
@@ -24,6 +25,8 @@
 - [Development](#development)
 - [Contributing](#contributing)
 - [License](#license)
+
+</details>
 
 ## Scope
 
@@ -112,17 +115,17 @@ console.log(config.buildType); // uiComponent
 
 ## Package Surface
 
-| Entry or asset | Purpose |
-| --- | --- |
-| `@arpadroid/forms` | Registers elements and exports the public JavaScript classes |
-| `@arpadroid/forms/arpadroid.config` | Arpadroid build configuration for tools that consume form projects |
-| `@arpadroid/forms/themes/*` | Public theme asset wildcard mapped to `dist/themes/*` |
-| `dist/@types/types.compiled.d.ts` | TypeScript entry selected by the package exports map |
-| `custom-elements.json` | Custom Elements Manifest for editor and tooling integrations |
-| `dist/i18n/en.json` and `dist/i18n/es.json` | Component locale assets |
-| `dist/themes/default/default.min.css` | Default form theme |
-| `dist/themes/dark/dark.min.css` | Dark theme additions |
-| `dist/themes/mobile/mobile.min.css` | Mobile theme additions |
+| Entry or asset                              | Purpose                                                            |
+| ------------------------------------------- | ------------------------------------------------------------------ |
+| `@arpadroid/forms`                          | Registers elements and exports the public JavaScript classes       |
+| `@arpadroid/forms/arpadroid.config`         | Arpadroid build configuration for tools that consume form projects |
+| `@arpadroid/forms/themes/*`                 | Public theme asset wildcard mapped to `dist/themes/*`              |
+| `dist/@types/types.compiled.d.ts`           | TypeScript entry selected by the package exports map               |
+| `custom-elements.json`                      | Custom Elements Manifest for editor and tooling integrations       |
+| `dist/i18n/en.json` and `dist/i18n/es.json` | Component locale assets                                            |
+| `dist/themes/default/default.min.css`       | Default form theme                                                 |
+| `dist/themes/dark/dark.min.css`             | Dark theme additions                                               |
+| `dist/themes/mobile/mobile.min.css`         | Mobile theme additions                                             |
 
 The package is ESM-only (`"type": "module"`). It intentionally has no CommonJS entry or command-line interface. Use named root imports rather than internal `src/` paths.
 
@@ -130,16 +133,16 @@ The package is ESM-only (`"type": "module"`). It intentionally has no CommonJS e
 
 Importing the root entry registers these component families:
 
-| Category | Custom elements |
-| --- | --- |
-| Form | `arpa-form`, `submit-button`, `reset-field` |
-| Base and layout | `arpa-field`, `group-field`, `array-field` |
-| Text | `text-field`, `textarea-field`, `password-field`, `email-field`, `url-field`, `tel-field`, `search-field` |
-| Numeric | `number-field`, `range-field`, `color-field` |
-| Date and time | `date-field`, `date-time-field`, `time-field`, `week-field`, `month-field` |
-| Choice | `select-field`, `select-combo`, `select-option`, `select-options`, `checkbox-field`, `checkboxes-field`, `checkbox-option`, `radio-field`, `radio-option`, `options-field`, `field-option`, `field-options` |
-| Files and tags | `file-field`, `file-item`, `file-list`, `image-field`, `image-item`, `image-list`, `tag-field`, `tag-option` |
-| Hidden | `hidden-field` |
+| Category        | Custom elements                                                                                                                                                                                             |
+| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Form            | `arpa-form`, `submit-button`, `reset-field`                                                                                                                                                                 |
+| Base and layout | `arpa-field`, `group-field`, `array-field`                                                                                                                                                                  |
+| Text            | `text-field`, `textarea-field`, `password-field`, `email-field`, `url-field`, `tel-field`, `search-field`                                                                                                   |
+| Numeric         | `number-field`, `range-field`, `color-field`                                                                                                                                                                |
+| Date and time   | `date-field`, `date-time-field`, `time-field`, `week-field`, `month-field`                                                                                                                                  |
+| Choice          | `select-field`, `select-combo`, `select-option`, `select-options`, `checkbox-field`, `checkboxes-field`, `checkbox-option`, `radio-field`, `radio-option`, `options-field`, `field-option`, `field-options` |
+| Files and tags  | `file-field`, `file-item`, `file-list`, `image-field`, `image-item`, `image-list`, `tag-field`, `tag-option`                                                                                                |
+| Hidden          | `hidden-field`                                                                                                                                                                                              |
 
 The root exports the corresponding JavaScript classes listed in `src/exports.js`. The custom-elements manifest is the authoritative inventory for attributes, methods, events, and slots.
 
